@@ -1,0 +1,33 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+pubspec.lock
+
+# Builds
+build/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/release/
+android/app/*.keystore
+android/app/*.jks
+
+# Xcode
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+
+# Secrets
+*.env
+*.pem
+*.p12
+
+# JetBrains / VSCode
+.vscode/
+.idea/
+*.iml
